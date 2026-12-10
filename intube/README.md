@@ -2,7 +2,7 @@
 
 준비일: 2026-11-04
 
-배포 주소: https://jongmissss.github.io/adhoc/intube/
+배포 주소: https://jjongmiss.github.io/adhoc/intube/
 
 | 앱 | Android | iOS |
 | --- | --- | --- |
