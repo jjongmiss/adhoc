@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "packageName": "kr.itube.imjangkok",
+  "versionCode": 2,
+  "versionName": "0.1.0",
+  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/imjangkok-2/imjangkok-2.apk",
+  "sizeBytes": 61712067,
+  "sha256": "b7d2dced426deb7a93b599c44d97df6bc3df1126476fe6e01043824ad6502f49",
+  "notes": [
+    "찍은 방향이 조금 틀어져도 맞는 건물이 후보에 남도록 개선",
+    "찍은 방향에 건물이 없으면 미리 고르지 않고 안내",
+    "앱을 켤 때 새 테스트 버전 알림"
+  ],
+  "publishedAt": "2026-12-12T17:05:07+09:00"
+}
