@@ -1,15 +1,13 @@
 {
   "schema": 1,
   "packageName": "com.arrivaltime.greenroute",
-  "versionCode": 7,
+  "versionCode": 8,
   "versionName": "1.0.0",
-  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-7/gotayo-7.apk",
-  "sizeBytes": 92740974,
-  "sha256": "8431df368c70f0964d2ac12b502395d0d4f582747ada9b742fead06e5a4c4857",
+  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-8/gotayo-8.apk",
+  "sizeBytes": 92744314,
+  "sha256": "b8b434490342612e8642cfd3451a4629bbbff3d832dca291230370787b4e161b",
   "notes": [
-    "정류장 선택 시 하단 시트를 바로 열고 shimmer 로딩 표시(다른 로딩 화면도 통일)",
-    "숭실대입구·이수·상도·응암 등 서울 지하철 역에서 열차 정보가 안 나오던 문제 수정",
-    "정류장 시트 글자 크기 축소"
+    "경기 정류장 노선 보완(진위3산업단지입구 등 TAGO 에 노선이 없는 경기 정류장을 경기도 버스 API 로 표시)"
   ],
-  "publishedAt": "2026-12-12T23:09:07+09:00"
+  "publishedAt": "2026-12-13T00:37:31+09:00"
 }
