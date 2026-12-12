@@ -1,15 +1,15 @@
 {
   "schema": 1,
   "packageName": "com.arrivaltime.greenroute",
-  "versionCode": 5,
+  "versionCode": 7,
   "versionName": "1.0.0",
-  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-5/gotayo-5.apk",
-  "sizeBytes": 83620761,
-  "sha256": "cace37d908b0cd01456119099069da0a82d344c3ae833356c1027b470edd9649",
+  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-7/gotayo-7.apk",
+  "sizeBytes": 92740974,
+  "sha256": "8431df368c70f0964d2ac12b502395d0d4f582747ada9b742fead06e5a4c4857",
   "notes": [
-    "노선을 누르면 도착 정보 전체를 볼 수 있어요.",
-    "정류장 화면 글자 크기를 더 줄였어요.",
-    "열차 정보가 없는 역에 안내 문구를 보여 줘요."
+    "정류장 선택 시 하단 시트를 바로 열고 shimmer 로딩 표시(다른 로딩 화면도 통일)",
+    "숭실대입구·이수·상도·응암 등 서울 지하철 역에서 열차 정보가 안 나오던 문제 수정",
+    "정류장 시트 글자 크기 축소"
   ],
-  "publishedAt": "2026-12-12T21:46:24+09:00"
+  "publishedAt": "2026-12-12T23:09:07+09:00"
 }
