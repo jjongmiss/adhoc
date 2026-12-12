@@ -1,14 +1,15 @@
 {
   "schema": 1,
   "packageName": "com.arrivaltime.greenroute",
-  "versionCode": 3,
+  "versionCode": 5,
   "versionName": "1.0.0",
-  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-3/gotayo-3.apk",
-  "sizeBytes": 79362481,
-  "sha256": "c92532831125c574a585cc24d60e022f064cad5c279b6ec9d9fb62276b6fc464",
+  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-5/gotayo-5.apk",
+  "sizeBytes": 83620761,
+  "sha256": "cace37d908b0cd01456119099069da0a82d344c3ae833356c1027b470edd9649",
   "notes": [
-    "부산 1~4호선 시간표를 추가했습니다.",
-    "광주 · 대전 · 대구 · 인천2호선 시간표도 들어 있습니다."
+    "노선을 누르면 도착 정보 전체를 볼 수 있어요.",
+    "정류장 화면 글자 크기를 더 줄였어요.",
+    "열차 정보가 없는 역에 안내 문구를 보여 줘요."
   ],
-  "publishedAt": "2026-12-12T21:03:10+09:00"
+  "publishedAt": "2026-12-12T21:46:24+09:00"
 }
