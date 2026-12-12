@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "packageName": "kr.itube.imjangkok",
-  "versionCode": 3,
+  "versionCode": 4,
   "versionName": "0.1.0",
-  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/imjangkok-3/imjangkok-3.apk",
-  "sizeBytes": 61712051,
-  "sha256": "14e5107a1739ab7802505d076f45272c7e2798b6277feeb57782fdbc5d4d3086",
+  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/imjangkok-4/imjangkok-4.apk",
+  "sizeBytes": 61714095,
+  "sha256": "4191f1de75e0ab5dd7374a8cf82396d25c2dcb23a744538715388a51ebcfb2bf",
   "notes": [
-    "업데이트 안내가 잘 뜨는지 확인하는 빌드입니다.",
-    "기능은 앞 빌드와 같습니다."
+    "불러오는 동안 빈 자리에 빛이 지나가는 효과를 넣었어요.",
+    "내 계정, 설정, 멤버십도 불러오는 중임을 보여 줘요."
   ],
-  "publishedAt": "2026-12-12T21:06:30+09:00"
+  "publishedAt": "2026-12-12T22:29:38+09:00"
 }
