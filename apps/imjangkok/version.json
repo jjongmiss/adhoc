@@ -1,15 +1,14 @@
 {
   "schema": 1,
   "packageName": "kr.itube.imjangkok",
-  "versionCode": 7,
+  "versionCode": 8,
   "versionName": "0.1.0",
-  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/imjangkok-7/imjangkok-7.apk",
-  "sizeBytes": 61777559,
-  "sha256": "7f5758dd7929e59d15eafc65f33cc1dd95b88bd1791ac6a5938002141c0cb70d",
+  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/imjangkok-8/imjangkok-8.apk",
+  "sizeBytes": 61783319,
+  "sha256": "565e328f4dc7977c56c2fc4932c7d631a97c859dda34ac937c877bb8a23e4d5d",
   "notes": [
-    "팝업 모양을 앱 전체에서 하나로 맞췄어요",
-    "로그아웃 · 연결 해제 창이 제목과 설명으로 나뉘어 읽기 쉬워졌어요",
-    "아래에서 올라오는 창이 휴대폰 아래 막대와 겹치지 않아요"
+    "단지 번호가 없는 상가 · 주택도 네이버 부동산의 동네 매물 목록으로 바로 가요.",
+    "상가 · 업무용 건물이면 상가 · 사무실 · 건물 매물만 보여요."
   ],
-  "publishedAt": "2026-12-13T20:47:47+09:00"
+  "publishedAt": "2026-12-13T21:21:33+09:00"
 }
