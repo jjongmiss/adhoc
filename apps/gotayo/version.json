@@ -1,17 +1,16 @@
 {
   "schema": 1,
   "packageName": "com.arrivaltime.greenroute",
-  "versionCode": 15,
+  "versionCode": 16,
   "versionName": "1.0.0",
-  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-15/gotayo-15.apk",
-  "sizeBytes": 83737285,
-  "sha256": "e6ca7b80f429fab87fedef0b066f5aaa3906374ba24d8a72a9b64fe974d906b9",
+  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-16/gotayo-16.apk",
+  "sizeBytes": 83759749,
+  "sha256": "4d6e7fe3b6bdc545f998564ffba544f985bf6a8df855f9b403efa7c370b6a202",
   "notes": [
-    "서울 정류장 정보를 최신으로 바꿨어요.",
-    "GTX-A·신림선과 노선명이 붙은 역 이름도 조회돼요.",
-    "인천·에버라인 역에 서울 열차가 섞여 나오지 않아요.",
-    "영월 정류장에서 지나는 노선을 볼 수 있어요.",
-    "빌드 14의 새 안내 창도 함께 들어 있어요."
+    "지도에서 기차역을 누르면 KTX·SRT·무궁화 등 다음 열차 시간표가 나옵니다.",
+    "지하철과 같은 역이면 역 화면에 '기차 시간표' 버튼이 생깁니다.",
+    "지난주 운행 기록으로 채운 시각은 '추정 시각'으로 표시합니다.",
+    "아직 수집 중인 역은 '준비 중'으로 나오며 잠시 뒤 다시 시도하면 됩니다."
   ],
-  "publishedAt": "2026-12-13T21:32:53+09:00"
+  "publishedAt": "2026-12-13T22:27:09+09:00"
 }
