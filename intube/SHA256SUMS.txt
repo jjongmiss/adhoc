@@ -1,4 +1,4 @@
 9f6ca3343c7f13ee1924cf94b16c6cf0a15ccc27a22844a8eb7abcbc11b310ab  assets/klms-android-1.1.12-9f6ca334.apk
 5d3f285dce9ce3e34db42733131d880bc7e2e19a3650c22a5a6c68fb7f6b2640  assets/klms-ios-1.1.0-120.ipa
-d8d90b6d9612360bba29614add535391186e6da820904e840c4ae1a55e71ddee  assets/tubelearn-android-1.1.17.apk
+1f0eb94e11111e7f2b95bc7abe07eb1784458083630bd8a9bdf25c223a6c9cb4  assets/tubelearn-android-1.1.18.apk
 bea7549375bd8fa5422da2bf2c06f39b4905dbcb9a076e87ea08bcb4499d84ac  assets/tubelearn-ios-1.0.8.ipa

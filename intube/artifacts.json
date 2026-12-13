@@ -36,13 +36,13 @@
       "app": "tubeLearn",
       "platform": "android",
       "bundleId": "com.intube.webbrowser",
-      "version": "1.1.17",
-      "build": "101125",
-      "file": "assets/tubelearn-android-1.1.17.apk",
+      "version": "1.1.18",
+      "build": "101126",
+      "file": "assets/tubelearn-android-1.1.18.apk",
       "bytes": 4952927,
-      "sha256": "d8d90b6d9612360bba29614add535391186e6da820904e840c4ae1a55e71ddee",
+      "sha256": "1f0eb94e11111e7f2b95bc7abe07eb1784458083630bd8a9bdf25c223a6c9cb4",
       "signing": "Upload key (signer cert SHA-256 2bd4661a65b823f0beff719ba4dd7c62826b972b826737bb4808ccf01495723b)",
-      "deviceQA": false,
+      "deviceQA": "2026-12-13",
       "preparedAt": "2026-12-13"
     },
     {
