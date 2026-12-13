@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "packageName": "com.arrivaltime.greenroute",
-  "versionCode": 8,
+  "versionCode": 9,
   "versionName": "1.0.0",
-  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-8/gotayo-8.apk",
-  "sizeBytes": 92744314,
-  "sha256": "b8b434490342612e8642cfd3451a4629bbbff3d832dca291230370787b4e161b",
+  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-9/gotayo-9.apk",
+  "sizeBytes": 92748002,
+  "sha256": "b6f9c99125cd0ac7c61a258b4c79a440d45550fa4b6d8ef8280c59db655a1dc6",
   "notes": [
-    "경기 정류장 노선 보완(진위3산업단지입구 등 TAGO 에 노선이 없는 경기 정류장을 경기도 버스 API 로 표시)"
+    "지도에서 정류장이나 역이 아닌 건물·상호를 누르면 아무 창도 열리지 않아요."
   ],
-  "publishedAt": "2026-12-13T00:37:31+09:00"
+  "publishedAt": "2026-12-13T14:52:00+09:00"
 }
