@@ -1,15 +1,17 @@
 {
   "schema": 1,
   "packageName": "com.arrivaltime.greenroute",
-  "versionCode": 14,
+  "versionCode": 15,
   "versionName": "1.0.0",
-  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-14/gotayo-14.apk",
-  "sizeBytes": 83689497,
-  "sha256": "bca7208c69c9f5f5d6df4fb8a87b7c50d72c715964bde2aa35983dbd0b21fe10",
+  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-15/gotayo-15.apk",
+  "sizeBytes": 83737285,
+  "sha256": "e6ca7b80f429fab87fedef0b066f5aaa3906374ba24d8a72a9b64fe974d906b9",
   "notes": [
-    "안내 창과 확인 창을 곧타요 디자인으로 새로 만들었어요",
-    "탈퇴처럼 되돌릴 수 없는 버튼은 빨간색으로 보여요",
-    "글자를 크게 써도 버튼이 화면 밖으로 밀리지 않게 했어요"
+    "서울 정류장 정보를 최신으로 바꿨어요.",
+    "GTX-A·신림선과 노선명이 붙은 역 이름도 조회돼요.",
+    "인천·에버라인 역에 서울 열차가 섞여 나오지 않아요.",
+    "영월 정류장에서 지나는 노선을 볼 수 있어요.",
+    "빌드 14의 새 안내 창도 함께 들어 있어요."
   ],
-  "publishedAt": "2026-12-13T20:53:23+09:00"
+  "publishedAt": "2026-12-13T21:32:53+09:00"
 }
