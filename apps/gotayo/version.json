@@ -1,14 +1,15 @@
 {
   "schema": 1,
   "packageName": "com.arrivaltime.greenroute",
-  "versionCode": 13,
+  "versionCode": 14,
   "versionName": "1.0.0",
-  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-13/gotayo-13.apk",
-  "sizeBytes": 92785534,
-  "sha256": "606ddd210279054e489e8fc1dec7f0846405203e6e64806c9a0886cb6ab3c142",
+  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-14/gotayo-14.apk",
+  "sizeBytes": 83689497,
+  "sha256": "bca7208c69c9f5f5d6df4fb8a87b7c50d72c715964bde2aa35983dbd0b21fe10",
   "notes": [
-    "대구 정류장에서 같은 번호의 버스가 여러 줄로 나오던 문제를 한 줄로 고쳤어요.",
-    "대구 정류장 노선 보완과 노선 수 표시 수정이 함께 들어 있어요."
+    "안내 창과 확인 창을 곧타요 디자인으로 새로 만들었어요",
+    "탈퇴처럼 되돌릴 수 없는 버튼은 빨간색으로 보여요",
+    "글자를 크게 써도 버튼이 화면 밖으로 밀리지 않게 했어요"
   ],
-  "publishedAt": "2026-12-13T19:22:24+09:00"
+  "publishedAt": "2026-12-13T20:53:23+09:00"
 }
