@@ -1,14 +1,15 @@
 {
   "schema": 1,
   "packageName": "kr.itube.imjangkok",
-  "versionCode": 4,
+  "versionCode": 5,
   "versionName": "0.1.0",
-  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/imjangkok-4/imjangkok-4.apk",
-  "sizeBytes": 61714095,
-  "sha256": "4191f1de75e0ab5dd7374a8cf82396d25c2dcb23a744538715388a51ebcfb2bf",
+  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/imjangkok-5/imjangkok-5.apk",
+  "sizeBytes": 61777711,
+  "sha256": "0c2c827fc8796503290925501abb62d9a726cd3d3785080be8ba05a7e24b6c3d",
   "notes": [
-    "불러오는 동안 빈 자리에 빛이 지나가는 효과를 넣었어요.",
-    "내 계정, 설정, 멤버십도 불러오는 중임을 보여 줘요."
+    "홈 카드의 더보기로 지역별 시세와 최근 아파트 거래를 볼 수 있어요",
+    "거래를 누르면 그 건물의 정보 화면이 열려요",
+    "건물 정보에서 실거래가 안 나오던 단지를 줄였어요"
   ],
-  "publishedAt": "2026-12-12T22:29:38+09:00"
+  "publishedAt": "2026-12-13T09:00:30+09:00"
 }
