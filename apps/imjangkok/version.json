@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "packageName": "kr.itube.imjangkok",
-  "versionCode": 8,
+  "versionCode": 9,
   "versionName": "0.1.0",
-  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/imjangkok-8/imjangkok-8.apk",
-  "sizeBytes": 61783319,
-  "sha256": "565e328f4dc7977c56c2fc4932c7d631a97c859dda34ac937c877bb8a23e4d5d",
+  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/imjangkok-9/imjangkok-9.apk",
+  "sizeBytes": 61788523,
+  "sha256": "94f68413fbc9a026c7f111c4878c7409a2b52184331f3d4388ff514cce29506a",
   "notes": [
-    "단지 번호가 없는 상가 · 주택도 네이버 부동산의 동네 매물 목록으로 바로 가요.",
-    "상가 · 업무용 건물이면 상가 · 사무실 · 건물 매물만 보여요."
+    "홈 시세에서 현위치 버튼을 누르면 지금 있는 지역으로 바로 바뀌어요.",
+    "거래 목록의 더 보기 · 접기 버튼을 깔끔하게 다듬었어요."
   ],
-  "publishedAt": "2026-12-13T21:21:33+09:00"
+  "publishedAt": "2026-12-13T21:45:02+09:00"
 }
