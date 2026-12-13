@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "packageName": "com.arrivaltime.greenroute",
-  "versionCode": 10,
+  "versionCode": 11,
   "versionName": "1.0.0",
-  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-10/gotayo-10.apk",
-  "sizeBytes": 92749438,
-  "sha256": "03069761559246eca62295ac55a9956a09d20cc5c5e00f018995eb50bf3f5f98",
+  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-11/gotayo-11.apk",
+  "sizeBytes": 92781250,
+  "sha256": "cea2faa35ae3d398bbb33aab35b4e3e76320a4a053144c99966c21381ef4694e",
   "notes": [
-    "팝업과 정류장 창이 뒤 화면·광고와 또렷하게 구분되도록 색과 테두리를 바꿨어요.",
-    "버스를 누르면 뜨는 상세 팝업에 노선 배지와 큰 도착 시간이 보여요."
+    "지도에서 여객선터미널·선착장을 누르면 그 항구의 출항 시간표가 보여요.",
+    "어제부터 8일 뒤까지 날짜를 골라 볼 수 있어요."
   ],
-  "publishedAt": "2026-12-13T16:15:49+09:00"
+  "publishedAt": "2026-12-13T17:48:56+09:00"
 }
