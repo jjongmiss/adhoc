@@ -1,14 +1,15 @@
 {
   "schema": 1,
   "packageName": "com.arrivaltime.greenroute",
-  "versionCode": 11,
+  "versionCode": 12,
   "versionName": "1.0.0",
-  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-11/gotayo-11.apk",
-  "sizeBytes": 92781250,
-  "sha256": "cea2faa35ae3d398bbb33aab35b4e3e76320a4a053144c99966c21381ef4694e",
+  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-12/gotayo-12.apk",
+  "sizeBytes": 92785646,
+  "sha256": "88156d69125677a4c6a1b73ea3ba549a45826490a65855c6de83df5581b6e73a",
   "notes": [
-    "지도에서 여객선터미널·선착장을 누르면 그 항구의 출항 시간표가 보여요.",
-    "어제부터 8일 뒤까지 날짜를 골라 볼 수 있어요."
+    "대구 정류장 중 노선이 비어 있던 곳에 대구시 도착정보를 보완했어요.",
+    "정류장 노선 수가 목록과 같게 표시돼요.",
+    "즐겨찾기한 방향의 도착시간만 보여 줘요."
   ],
-  "publishedAt": "2026-12-13T17:48:56+09:00"
+  "publishedAt": "2026-12-13T19:13:43+09:00"
 }
