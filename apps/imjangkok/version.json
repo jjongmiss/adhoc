@@ -1,14 +1,13 @@
 {
   "schema": 1,
   "packageName": "kr.itube.imjangkok",
-  "versionCode": 9,
+  "versionCode": 10,
   "versionName": "0.1.0",
-  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/imjangkok-9/imjangkok-9.apk",
-  "sizeBytes": 61788523,
-  "sha256": "94f68413fbc9a026c7f111c4878c7409a2b52184331f3d4388ff514cce29506a",
+  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/imjangkok-10/imjangkok-10.apk",
+  "sizeBytes": 61789135,
+  "sha256": "d50dd5882bf9a7c3cab80d3d4c939dc5982b6a2d98fd1592c116a8edb6987afc",
   "notes": [
-    "홈 시세에서 현위치 버튼을 누르면 지금 있는 지역으로 바로 바뀌어요.",
-    "거래 목록의 더 보기 · 접기 버튼을 깔끔하게 다듬었어요."
+    "앱을 끄지 않고 다시 들어와도 새 버전 알림이 떠요."
   ],
-  "publishedAt": "2026-12-13T21:45:02+09:00"
+  "publishedAt": "2026-12-13T22:16:20+09:00"
 }
