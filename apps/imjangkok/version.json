@@ -1,15 +1,15 @@
 {
   "schema": 1,
   "packageName": "kr.itube.imjangkok",
-  "versionCode": 6,
+  "versionCode": 7,
   "versionName": "0.1.0",
-  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/imjangkok-6/imjangkok-6.apk",
-  "sizeBytes": 61779547,
-  "sha256": "23fc59e74e6b65c60e4b19b421158342f663d47f250f1eec9807efee5a747938",
+  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/imjangkok-7/imjangkok-7.apk",
+  "sizeBytes": 61777559,
+  "sha256": "7f5758dd7929e59d15eafc65f33cc1dd95b88bd1791ac6a5938002141c0cb70d",
   "notes": [
-    "건물 정보에서 네이버 부동산 단지 페이지로 바로 갈 수 있는 곳이 3곳에서 크게 늘었어요",
-    "단지를 찾지 못하면 네이버 지도 검색만 보여요",
-    "건물 확인이 늦을 때 가게 정보가 빠지던 문제를 고쳤어요"
+    "팝업 모양을 앱 전체에서 하나로 맞췄어요",
+    "로그아웃 · 연결 해제 창이 제목과 설명으로 나뉘어 읽기 쉬워졌어요",
+    "아래에서 올라오는 창이 휴대폰 아래 막대와 겹치지 않아요"
   ],
-  "publishedAt": "2026-12-13T19:47:37+09:00"
+  "publishedAt": "2026-12-13T20:47:47+09:00"
 }
