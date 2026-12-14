@@ -1,17 +1,14 @@
 {
   "schema": 1,
   "packageName": "kr.itube.imjangkok",
-  "versionCode": 11,
+  "versionCode": 12,
   "versionName": "0.1.0",
-  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/imjangkok-11/imjangkok-11.apk",
-  "sizeBytes": 61773059,
-  "sha256": "6b8b17c13070c15272d67b880119bbb8826c2282c941a42b28af54171346ba67",
+  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/imjangkok-12/imjangkok-12.apk",
+  "sizeBytes": 61779471,
+  "sha256": "71bb481a6a87e450ce776dd2c5743afb5466019b209bbcdfd6c2e476a0c1130f",
   "notes": [
-    "약관에 동의해야 쓸 수 있어요(기존 회원도 처음 한 번).",
-    "동의하면 내 기록이 서버에 자동으로 보관돼요.",
-    "찍기는 바로 카메라로 열려요.",
-    "갤러리 사진은 카메라 화면의 작은 버튼으로 찾아요.",
-    "주소 검색은 검색만 할 수 있게 정리했어요."
+    "설정에서 화면 테마를 고를 수 있어요(자동 · 라이트 · 다크).",
+    "자동은 휴대폰의 화면 설정을 따라요."
   ],
-  "publishedAt": "2026-12-14T07:20:27+09:00"
+  "publishedAt": "2026-12-14T09:23:20+09:00"
 }
