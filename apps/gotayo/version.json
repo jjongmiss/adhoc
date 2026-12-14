@@ -1,16 +1,15 @@
 {
   "schema": 1,
   "packageName": "com.arrivaltime.greenroute",
-  "versionCode": 18,
+  "versionCode": 19,
   "versionName": "1.0.0",
-  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-18/gotayo-18.apk",
-  "sizeBytes": 83766433,
-  "sha256": "735949a3f0705312febb91a67e6045d2c652dbbaf6b70cdbaf3883092e224bdc",
+  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-19/gotayo-19.apk",
+  "sizeBytes": 83768737,
+  "sha256": "ebfaacb0511556509ddc3685eb1efa57562f20733ef97efee6dc847b1d66d4f3",
   "notes": [
-    "설정에서 화면 테마를 고를 수 있어요.",
-    "시스템, 라이트, 다크 중에서 선택해요.",
-    "고른 테마는 바로 바뀌고 앱을 다시 켜도 유지돼요.",
-    "지도 배경은 다크에서도 밝은 색 그대로예요."
+    "정류장 근처 알림 거리에 30m를 추가했어요.",
+    "30m를 고르면 더 정확한 위치로 확인해요.",
+    "위치 오차가 크면 100m 안에서도 알림이 올 수 있어요."
   ],
-  "publishedAt": "2026-12-14T09:33:59+09:00"
+  "publishedAt": "2026-12-15T07:27:55+09:00"
 }
