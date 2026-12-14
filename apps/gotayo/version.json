@@ -1,15 +1,16 @@
 {
   "schema": 1,
   "packageName": "com.arrivaltime.greenroute",
-  "versionCode": 17,
+  "versionCode": 18,
   "versionName": "1.0.0",
-  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-17/gotayo-17.apk",
-  "sizeBytes": 83763297,
-  "sha256": "8f46e99ecea6492c7f13fc608a30349d30e7ba6f203d39ea6525b2205f8d7195",
+  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-18/gotayo-18.apk",
+  "sizeBytes": 83766433,
+  "sha256": "735949a3f0705312febb91a67e6045d2c652dbbaf6b70cdbaf3883092e224bdc",
   "notes": [
-    "대구 · 경산 · 구미 · 칠곡 · 김해 · 광양처럼 시 경계에 있는 정류장에서 버스가 하나도 안 나오던 문제를 고쳤습니다.",
-    "전국 정류장을 대조해 약 1만 곳이 새로 버스 노선을 보여 줍니다.",
-    "전남 장흥역을 눌렀을 때 경기 장흥역 시간표가 열릴 수 있던 문제를 고쳤습니다."
+    "설정에서 화면 테마를 고를 수 있어요.",
+    "시스템, 라이트, 다크 중에서 선택해요.",
+    "고른 테마는 바로 바뀌고 앱을 다시 켜도 유지돼요.",
+    "지도 배경은 다크에서도 밝은 색 그대로예요."
   ],
-  "publishedAt": "2026-12-14T07:25:46+09:00"
+  "publishedAt": "2026-12-14T09:33:59+09:00"
 }
