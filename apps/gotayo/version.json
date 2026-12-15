@@ -1,14 +1,13 @@
 {
   "schema": 1,
   "packageName": "com.arrivaltime.greenroute",
-  "versionCode": 25,
+  "versionCode": 26,
   "versionName": "1.0.0",
-  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-25/gotayo-25.apk",
-  "sizeBytes": 83918613,
-  "sha256": "b2065b0f3e12ef459a75252411cde7c6755442de8c7678bbff2515e28c6a416a",
+  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-26/gotayo-26.apk",
+  "sizeBytes": 83918657,
+  "sha256": "c7be3604c993d5a7b0fc22f06576ec052e3c1e4199f0fe9cf732089f62bac148",
   "notes": [
-    "지하철 1~8호선 평소 혼잡도(서울교통공사 30분 통계) 배지",
-    "지하철 알림·음성은 평소 붐비는 시간에만 '평소 붐빔'"
+    "노선 상세에서 혼잡도 배지가 '평소 …'로 잘리던 문제 수정"
   ],
-  "publishedAt": "2026-12-15T19:27:18+09:00"
+  "publishedAt": "2026-12-15T22:43:39+09:00"
 }
