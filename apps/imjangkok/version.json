@@ -1,17 +1,14 @@
 {
   "schema": 1,
   "packageName": "kr.itube.imjangkok",
-  "versionCode": 13,
+  "versionCode": 14,
   "versionName": "0.1.0",
-  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/imjangkok-13/imjangkok-13.apk",
-  "sizeBytes": 87549433,
-  "sha256": "b649e97b5f265753da69ca07f25b53d3b2d5e3ba927c39aac48bae7b19652f49",
+  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/imjangkok-14/imjangkok-14.apk",
+  "sizeBytes": 87549225,
+  "sha256": "b86b4d0e3aac7bcb5048b324e5dbb9b5e37da9b71a5830eb62d36f5fba0a026b",
   "notes": [
-    "네이버 동네 매물 링크에 건물 유형 필터 적용.",
-    "지도 건물에 이름·도로명 표시.",
-    "사람 얼굴·신체가 크게 나온 사진은 안내 후 다시 찍기.",
-    "앱 시작 화면에서 업데이트 확인.",
-    "처음 찍을 때 촬영 가이드 안내."
+    "처리방침 갱신(땅 정보 조회 · 사진 확인)으로 다시 동의가 필요해요.",
+    "도움말에 촬영 요령과 사람 사진 안내를 추가했어요."
   ],
-  "publishedAt": "2026-12-15T18:21:38+09:00"
+  "publishedAt": "2026-12-15T19:00:52+09:00"
 }
