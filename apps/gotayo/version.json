@@ -1,13 +1,14 @@
 {
   "schema": 1,
   "packageName": "com.arrivaltime.greenroute",
-  "versionCode": 29,
+  "versionCode": 30,
   "versionName": "1.0.0",
-  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-29/gotayo-29.apk",
-  "sizeBytes": 83920773,
-  "sha256": "068fc2563f0df58ce9527286e290df075354a679390ae8379e1dadc00f3c47e7",
+  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-30/gotayo-30.apk",
+  "sizeBytes": 83922389,
+  "sha256": "854b1447eb2e42fd0303356ff3e7212d6e6aa660987c280cbcbc80fb2e3177d1",
   "notes": [
-    "정류장 즐겨찾기만 보기: 즐겨찾기 0개면 전체 노선 대신 빈 안내와 '전체 노선 보기' 버튼"
+    "설정에 다녀와도 받은 하단 배너 유지, 종료 광고는 실패 시 다시 받음",
+    "설정 프로필에 카카오·네이버·구글 아이콘"
   ],
-  "publishedAt": "2026-12-15T23:12:51+09:00"
+  "publishedAt": "2026-12-15T23:30:49+09:00"
 }
