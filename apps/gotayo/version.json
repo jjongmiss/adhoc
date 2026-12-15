@@ -1,15 +1,13 @@
 {
   "schema": 1,
   "packageName": "com.arrivaltime.greenroute",
-  "versionCode": 22,
+  "versionCode": 23,
   "versionName": "1.0.0",
-  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-22/gotayo-22.apk",
+  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-23/gotayo-23.apk",
   "sizeBytes": 83801693,
-  "sha256": "79e52013e515a15531eabb52ab02c69468657151e7a678f75bb4290bbd068be3",
+  "sha256": "faec94fb2ea7f44667d97d71413cd273461c6e2069c190682f91bcea2c855ae7",
   "notes": [
-    "정류장 근처 거리 알림: 위치를 모르거나 부정확하면 알림을 보내지 않음(멀리 있는데 울리던 문제)",
-    "알림 시간대에 위치를 30초마다 받아 거리 판정",
-    "위치 권한이 부족하면 즐겨찾기 화면에 안내"
+    "홈 화면 앱 아이콘을 새 아이콘(v6)으로 변경"
   ],
-  "publishedAt": "2026-12-15T17:43:03+09:00"
+  "publishedAt": "2026-12-15T17:47:31+09:00"
 }
