@@ -1,14 +1,13 @@
 {
   "schema": 1,
   "packageName": "com.arrivaltime.greenroute",
-  "versionCode": 30,
+  "versionCode": 31,
   "versionName": "1.0.0",
-  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-30/gotayo-30.apk",
-  "sizeBytes": 83922389,
-  "sha256": "854b1447eb2e42fd0303356ff3e7212d6e6aa660987c280cbcbc80fb2e3177d1",
+  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-31/gotayo-31.apk",
+  "sizeBytes": 83922393,
+  "sha256": "2e717e1eba230cd3a5074be46784b7f8944a110e0d1f5b044ea1ce6d4f5b956d",
   "notes": [
-    "설정에 다녀와도 받은 하단 배너 유지, 종료 광고는 실패 시 다시 받음",
-    "설정 프로필에 카카오·네이버·구글 아이콘"
+    "테스트 빌드는 구글 테스트 광고만 표시(실광고 클릭 위험 제거)"
   ],
-  "publishedAt": "2026-12-15T23:30:49+09:00"
+  "publishedAt": "2026-12-15T23:38:01+09:00"
 }
