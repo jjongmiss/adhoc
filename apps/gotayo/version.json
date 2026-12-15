@@ -1,14 +1,13 @@
 {
   "schema": 1,
   "packageName": "com.arrivaltime.greenroute",
-  "versionCode": 27,
+  "versionCode": 28,
   "versionName": "1.0.0",
-  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-27/gotayo-27.apk",
-  "sizeBytes": 83921329,
-  "sha256": "66eed51d5d339e1ed09db25cddfb5213911f8e9bcde7010e7b589261f925ee8b",
+  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-28/gotayo-28.apk",
+  "sizeBytes": 83921261,
+  "sha256": "3f20dab01a199fdcbcd873114600361eb5ee7ba4e6e2b82d71f6dbf15524947b",
   "notes": [
-    "현재 위치 버튼 무한 로딩 수정(최대 8초, 마지막 위치 먼저)",
-    "현재 위치가 지도 가운데로 오게 수정"
+    "현재 위치를 GPS 포함으로 조회(와이파이 꺼짐·기지국 오차로 빗나가던 문제)"
   ],
-  "publishedAt": "2026-12-15T23:03:35+09:00"
+  "publishedAt": "2026-12-15T23:08:22+09:00"
 }
