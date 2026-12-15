@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "packageName": "com.arrivaltime.greenroute",
-  "versionCode": 31,
+  "versionCode": 32,
   "versionName": "1.0.0",
-  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-31/gotayo-31.apk",
-  "sizeBytes": 83922393,
-  "sha256": "2e717e1eba230cd3a5074be46784b7f8944a110e0d1f5b044ea1ce6d4f5b956d",
+  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-32/gotayo-32.apk",
+  "sizeBytes": 83927909,
+  "sha256": "caee8c6765dc6ad4991be85292221300cd4ae242325f5ac518bc45157bd59147",
   "notes": [
-    "테스트 빌드는 구글 테스트 광고만 표시(실광고 클릭 위험 제거)"
+    "멤버십 1회 결제(평생 이용권)로 변경, 앱 조회 기록 동의 v2·거리 알림 판정 기록, 스토어 준비(권한 정리·백업 차단)"
   ],
-  "publishedAt": "2026-12-15T23:38:01+09:00"
+  "publishedAt": "2026-12-16T00:12:10+09:00"
 }
