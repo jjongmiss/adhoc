@@ -1,15 +1,16 @@
 {
   "schema": 1,
   "packageName": "com.arrivaltime.greenroute",
-  "versionCode": 20,
+  "versionCode": 21,
   "versionName": "1.0.0",
-  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-20/gotayo-20.apk",
-  "sizeBytes": 83767829,
-  "sha256": "165201acf593650793d7379a8e6709a4edb6172892957bd74ecfc93214e5b7e3",
+  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-21/gotayo-21.apk",
+  "sizeBytes": 83780661,
+  "sha256": "ffb18eefabcbb37f73d4d12d339c692cc8c7317365aa1df0839d5e429b9d9bb4",
   "notes": [
-    "정류장에 있으면 버스가 지나가도 다음 버스를 계속 알려요.",
-    "설정한 거리 밖으로 나가면 알림을 멈추고 돌아오면 다시 알려요.",
-    "지하나 실내에서 위치가 부정확해도 알림이 덜 빠져요."
+    "정류장에서 '즐겨찾기' 별 칩으로 즐겨찾기 노선만 보기(켜 두면 계속 유지)",
+    "즐겨찾기 화면 정류장별 접기/펼치기, 모두 펼치기·접기",
+    "'곧타요 도착 알림 사용 중' 상시 알림은 알림 시간대에만 표시('알람 및 리마인더' 허용 안내)",
+    "업데이트 확인을 스플래시 화면에서"
   ],
-  "publishedAt": "2026-12-15T08:00:47+09:00"
+  "publishedAt": "2026-12-15T15:51:55+09:00"
 }
