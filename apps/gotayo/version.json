@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "packageName": "com.arrivaltime.greenroute",
-  "versionCode": 24,
+  "versionCode": 25,
   "versionName": "1.0.0",
-  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-24/gotayo-24.apk",
-  "sizeBytes": 83807165,
-  "sha256": "1382fe218ce3d2e8cf8f3298d11d8c69b28452966da1770dea89146987707781",
+  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-25/gotayo-25.apk",
+  "sizeBytes": 83918613,
+  "sha256": "b2065b0f3e12ef459a75252411cde7c6755442de8c7678bbff2515e28c6a416a",
   "notes": [
-    "서울·경기 버스 실시간 혼잡도(여유·보통·혼잡·만차, 좌석버스 빈자리) 표시",
-    "도착 알림·음성에 혼잡 정보(음성은 혼잡·만차·만석일 때만)"
+    "지하철 1~8호선 평소 혼잡도(서울교통공사 30분 통계) 배지",
+    "지하철 알림·음성은 평소 붐비는 시간에만 '평소 붐빔'"
   ],
-  "publishedAt": "2026-12-15T19:02:09+09:00"
+  "publishedAt": "2026-12-15T19:27:18+09:00"
 }
