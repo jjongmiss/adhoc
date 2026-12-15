@@ -1,14 +1,17 @@
 {
   "schema": 1,
   "packageName": "kr.itube.imjangkok",
-  "versionCode": 12,
+  "versionCode": 13,
   "versionName": "0.1.0",
-  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/imjangkok-12/imjangkok-12.apk",
-  "sizeBytes": 61779471,
-  "sha256": "71bb481a6a87e450ce776dd2c5743afb5466019b209bbcdfd6c2e476a0c1130f",
+  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/imjangkok-13/imjangkok-13.apk",
+  "sizeBytes": 87549433,
+  "sha256": "b649e97b5f265753da69ca07f25b53d3b2d5e3ba927c39aac48bae7b19652f49",
   "notes": [
-    "설정에서 화면 테마를 고를 수 있어요(자동 · 라이트 · 다크).",
-    "자동은 휴대폰의 화면 설정을 따라요."
+    "네이버 동네 매물 링크에 건물 유형 필터 적용.",
+    "지도 건물에 이름·도로명 표시.",
+    "사람 얼굴·신체가 크게 나온 사진은 안내 후 다시 찍기.",
+    "앱 시작 화면에서 업데이트 확인.",
+    "처음 찍을 때 촬영 가이드 안내."
   ],
-  "publishedAt": "2026-12-14T09:23:20+09:00"
+  "publishedAt": "2026-12-15T18:21:38+09:00"
 }
