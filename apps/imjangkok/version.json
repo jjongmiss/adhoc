@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "packageName": "kr.itube.imjangkok",
-  "versionCode": 15,
+  "versionCode": 16,
   "versionName": "0.1.0",
-  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/imjangkok-15/imjangkok-15.apk",
-  "sizeBytes": 87549333,
-  "sha256": "569830a39743cc82500f2de69759585f0d47499bf2a9a13471d97046551ac99f",
+  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/imjangkok-16/imjangkok-16.apk",
+  "sizeBytes": 87561469,
+  "sha256": "4e57aa4160bc6573870e926e751a4b91393acd2b8a864ad531f7b6babe880a48",
   "notes": [
-    "약관 다시 동의 화면 설명을 이번 개정 내용(땅 정보 조회, 사진 확인)으로 바꿨어요.",
-    "지도에서 빈 땅을 누르면 땅 정보를 볼 수 있어요."
+    "얼굴·사람 사진 확인을 더 확실하게 했어요.",
+    "사진을 찍은 뒤 확인에 몇 초 걸릴 수 있어요."
   ],
-  "publishedAt": "2026-12-15T22:54:33+09:00"
+  "publishedAt": "2026-12-16T17:18:32+09:00"
 }
