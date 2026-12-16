@@ -1,14 +1,15 @@
 {
   "schema": 1,
   "packageName": "com.arrivaltime.greenroute",
-  "versionCode": 34,
+  "versionCode": 36,
   "versionName": "1.0.0",
-  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-34/gotayo-34.apk",
-  "sizeBytes": 83926117,
-  "sha256": "17de9ca43526957a9e2727b25c3c15881027acd97d8496bcf55fdedf2e73efb3",
+  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-36/gotayo-36.apk",
+  "sizeBytes": 83928253,
+  "sha256": "84600f5c663578e60adbd54dc150612ad4eb38b5036f328876a42183d0d6aa83",
   "notes": [
-    "도착 알림 제목을 노선 먼저(예: 472번 · 강남역)로 바꿈.",
-    "알림이 안 올 때 원인을 남기는 진단 기록 추가 — 설정 > 진단 기록 공유로 보내 주세요."
+    "앱을 켜면 지도가 현위치로 바로 이동(위치 권한이 허용된 경우).",
+    "켜자마자 지도를 직접 움직이면 자동 이동은 취소됨.",
+    "34의 알림 제목·진단 기록 포함."
   ],
-  "publishedAt": "2026-12-17T08:31:58+09:00"
+  "publishedAt": "2026-12-17T08:47:14+09:00"
 }
