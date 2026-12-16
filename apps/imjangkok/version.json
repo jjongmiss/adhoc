@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "packageName": "kr.itube.imjangkok",
-  "versionCode": 16,
+  "versionCode": 17,
   "versionName": "0.1.0",
-  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/imjangkok-16/imjangkok-16.apk",
-  "sizeBytes": 87561469,
-  "sha256": "4e57aa4160bc6573870e926e751a4b91393acd2b8a864ad531f7b6babe880a48",
+  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/imjangkok-17/imjangkok-17.apk",
+  "sizeBytes": 87562705,
+  "sha256": "14caca5a9d61145dd591c601041049a963644810983b76eb20b88b0b8aac4ad9",
   "notes": [
-    "얼굴·사람 사진 확인을 더 확실하게 했어요.",
-    "사진을 찍은 뒤 확인에 몇 초 걸릴 수 있어요."
+    "건물이나 땅으로 보이는 사진만 쓸 수 있게 바꿨어요.",
+    "사람·실내·발 같은 사진은 다시 찍기를 안내해요."
   ],
-  "publishedAt": "2026-12-16T17:18:32+09:00"
+  "publishedAt": "2026-12-16T18:43:06+09:00"
 }
