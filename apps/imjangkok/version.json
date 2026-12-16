@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "packageName": "kr.itube.imjangkok",
-  "versionCode": 17,
+  "versionCode": 18,
   "versionName": "0.1.0",
-  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/imjangkok-17/imjangkok-17.apk",
-  "sizeBytes": 87562705,
-  "sha256": "14caca5a9d61145dd591c601041049a963644810983b76eb20b88b0b8aac4ad9",
+  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/imjangkok-18/imjangkok-18.apk",
+  "sizeBytes": 87565617,
+  "sha256": "866d3a1c858c9c0eb5095760e4692c4e8575718512d8ddd7b542ffc2688bb219",
   "notes": [
-    "건물이나 땅으로 보이는 사진만 쓸 수 있게 바꿨어요.",
-    "사람·실내·발 같은 사진은 다시 찍기를 안내해요."
+    "지도에서 현위치 버튼을 누르면 내가 움직이는 대로 지도가 따라와요.",
+    "다시 누르거나 화면을 나가면 꺼져요."
   ],
-  "publishedAt": "2026-12-16T18:43:06+09:00"
+  "publishedAt": "2026-12-17T08:04:50+09:00"
 }
