@@ -1,14 +1,13 @@
 {
   "schema": 1,
   "packageName": "com.arrivaltime.greenroute",
-  "versionCode": 48,
+  "versionCode": 49,
   "versionName": "1.0.0",
-  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-48/gotayo-48.apk",
-  "sizeBytes": 84595758,
-  "sha256": "9319d613976d15e113b44f7da5c0820fe6468ae50847a7bb89428fcf8607b63f",
+  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-49/gotayo-49.apk",
+  "sizeBytes": 84600590,
+  "sha256": "7d61f7c3a3f194138a48336410eece921e7d89e265b700ed0d123e2bfd4a5eea",
   "notes": [
-    "설정의 진단 기록 공유를 누르면 화면이 멈추던 문제를 고쳤습니다.",
-    "이제 진단 기록을 txt 파일로 공유합니다."
+    "테스트 전용 정류장까지 거리 표시를 노선마다가 아니라 정류장 칸에 한 번만 보여 줍니다."
   ],
-  "publishedAt": "2026-12-18T08:07:59+09:00"
+  "publishedAt": "2026-12-18T08:24:40+09:00"
 }
