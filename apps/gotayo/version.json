@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "packageName": "com.arrivaltime.greenroute",
-  "versionCode": 47,
+  "versionCode": 48,
   "versionName": "1.0.0",
-  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-47/gotayo-47.apk",
-  "sizeBytes": 84595882,
-  "sha256": "97d9bef4265f477ed0e470adda90451ee263d63f70b166805ead48da67970c15",
+  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-48/gotayo-48.apk",
+  "sizeBytes": 84595758,
+  "sha256": "9319d613976d15e113b44f7da5c0820fe6468ae50847a7bb89428fcf8607b63f",
   "notes": [
-    "생체 인증 창에서 취소하면 휴대폰 PIN·패턴 화면으로 넘어갑니다.",
-    "설정 앱 잠금에서 생체 인증, PIN·패턴, 잠금 없음 중 고를 수 있습니다."
+    "설정의 진단 기록 공유를 누르면 화면이 멈추던 문제를 고쳤습니다.",
+    "이제 진단 기록을 txt 파일로 공유합니다."
   ],
-  "publishedAt": "2026-12-18T07:12:00+09:00"
+  "publishedAt": "2026-12-18T08:07:59+09:00"
 }
