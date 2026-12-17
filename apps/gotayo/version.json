@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "packageName": "com.arrivaltime.greenroute",
-  "versionCode": 37,
+  "versionCode": 39,
   "versionName": "1.0.0",
-  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-37/gotayo-37.apk",
-  "sizeBytes": 83945465,
-  "sha256": "da5440ea113373cb190c24cef01650d65deb74f9e762bea1066205c04c840301",
+  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-39/gotayo-39.apk",
+  "sizeBytes": 84301613,
+  "sha256": "c8191872c915dd9aa7c7ad0e9f45ffe98d5d98a1852c667b985ad979ce412402",
   "notes": [
-    "아침 도착 알림 미발송 수정: 화면 뒤에서 앱 상태를 기기 기준으로 판단, 위치가 없으면 그 자리에서 새로 측정(최대 12초).",
-    "또 안 오면 설정 > 진단 기록 공유로 보내 주세요."
+    "설정 > 앱 정보 추가: 버전·빌드, 최신 버전 여부, 오픈소스 라이선스, 문의하기, 약관 링크.",
+    "37의 도착 알림 수정 포함."
   ],
-  "publishedAt": "2026-12-17T09:03:46+09:00"
+  "publishedAt": "2026-12-17T13:51:21+09:00"
 }
