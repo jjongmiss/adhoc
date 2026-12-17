@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "packageName": "com.arrivaltime.greenroute",
-  "versionCode": 44,
+  "versionCode": 45,
   "versionName": "1.0.0",
-  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-44/gotayo-44.apk",
-  "sizeBytes": 84311145,
-  "sha256": "5bc8226128af21a75abaed710ec85d422f733602048be93ed4cb3196ff1f8ecd",
+  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-45/gotayo-45.apk",
+  "sizeBytes": 84317897,
+  "sha256": "1a71e9297e6a01ec6a966865bcc9d88a91529163532f2e1369f9d5f94a6a42eb",
   "notes": [
-    "버스 즐겨찾기 위치를 실제 정류장 좌표로 저장 · 기존 즐겨찾기 좌표 자동 보정(앱 한 번 열면 적용).",
-    "30m 거리 조건 알림 안 오던 문제 수정"
+    "테스트 전용: 즐겨찾기 화면 카드에 정류장까지 실시간 거리 · 오차 · 알림 판정(가까움/멂)과 저장 좌표 표시.",
+    "정류장 앞에서 즐겨찾기 화면을 열어 거리 줄을 캡처해 주세요"
   ],
-  "publishedAt": "2026-12-17T23:20:20+09:00"
+  "publishedAt": "2026-12-18T00:46:49+09:00"
 }
