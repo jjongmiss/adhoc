@@ -1,15 +1,16 @@
 {
   "schema": 1,
   "packageName": "com.arrivaltime.greenroute",
-  "versionCode": 50,
+  "versionCode": 51,
   "versionName": "1.0.0",
-  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-50/gotayo-50.apk",
-  "sizeBytes": 84602190,
-  "sha256": "746eb330153b18043210ef06c1f1967afd6437f75371e3d0fe2a34cba334c02c",
+  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-51/gotayo-51.apk",
+  "sizeBytes": 84606082,
+  "sha256": "3054892f08f1084387398d64910d66ad656c9a97274ed8745525bb51aaa2ae96",
   "notes": [
-    "진단 기록 공유를 zip 파일로 보내 카카오톡에 첨부되게 했어요.",
-    "정류장 200m 안에서는 15초마다 거리를 다시 확인해요.",
-    "정류장 근처에서는 위치를 10초마다 받아 알림이 덜 늦어요."
+    "지하철 즐겨찾기를 상행·하행 따로 저장할 수 있어요.",
+    "저장하면 알림이 오는 요일과 시간을 알려 주고 바로 바꿀 수 있어요.",
+    "지하철 전역 도착을 지금 도착으로 알리던 문제를 고쳤어요.",
+    "지하철 거리 조건 기본값을 300m로 넓혔어요."
   ],
-  "publishedAt": "2026-12-18T08:55:20+09:00"
+  "publishedAt": "2026-12-18T16:41:28+09:00"
 }
