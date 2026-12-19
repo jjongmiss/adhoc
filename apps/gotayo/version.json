@@ -1,17 +1,17 @@
 {
   "schema": 1,
   "packageName": "com.arrivaltime.greenroute",
-  "versionCode": 58,
+  "versionCode": 59,
   "versionName": "1.0.0",
-  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-58/gotayo-58.apk",
-  "sizeBytes": 84735382,
-  "sha256": "2a02bf8cb507b4178199bced148142e9f2a8791d8a8706367b88965289ab9194",
+  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-59/gotayo-59.apk",
+  "sizeBytes": 84868502,
+  "sha256": "24eed71a893a663bdb4c7919e404d46e2d74e6093dac57ba93e32a60e2d15038",
   "notes": [
-    "처음 쓰는 분을 위해 지도에 첫 안내 카드를 넣었습니다.",
-    "알림 설정에서 언제 · 어디서 알리는지 그림과 문장으로 보여 줍니다.",
-    "위치와 상관없이 받는 '어디서나'를 고를 수 있습니다.",
-    "새로 저장하면 지금 시각부터 30분으로 알림 시간이 잡힙니다.",
-    "정류장 알림 설정 아이콘을 바꾸고 즐겨찾기 개수 표시를 뺐습니다."
+    "즐겨찾기 알림 설정에서 첫차 · 막차 알림을 켤 수 있어요(서울 버스, 수도권 전철, 부산 · 대구 · 대전 · 광주 · 인천2호선).",
+    "지하철은 내릴 역을 고르면 그 역까지 가는 첫차 · 막차를 알려요.",
+    "서울 버스는 막차가 실제로 다가오면 몇 분 뒤 오는지 한 번 더 알려요.",
+    "대전 1호선 저녁 시각을 2026년 3월 개정에 맞추고, 빠진 막차를 넣었어요.",
+    "광주 1호선 일부 역의 토 · 휴일 · 명절 시각과 행선지를 바로잡았어요."
   ],
-  "publishedAt": "2026-12-19T22:38:18+09:00"
+  "publishedAt": "2026-12-20T00:24:03+09:00"
 }
