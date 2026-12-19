@@ -1,16 +1,17 @@
 {
   "schema": 1,
   "packageName": "kr.itube.imjangkok",
-  "versionCode": 25,
+  "versionCode": 26,
   "versionName": "0.1.0",
-  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/imjangkok-25/imjangkok-25.apk",
-  "sizeBytes": 87906257,
-  "sha256": "5123bd86b19c2b34221310a4369b92fd3568d89021a7704506da5b692ffa31b0",
+  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/imjangkok-26/imjangkok-26.apk",
+  "sizeBytes": 88002233,
+  "sha256": "97cc878affdd18ad5d2114c227b1d9c4dd9e13cb31c5a0c0d90d29f0fec010f4",
   "notes": [
-    "지역 바꾸기 화면을 새로 꾸몄어요.",
-    "시군구마다 시세와 변화율을 함께 보여줘요.",
-    "오름은 빨강, 내림은 파랑으로 보여줘요.",
-    "지금 보는 지역이 바로 보이게 목록을 열어요."
+    "앱 색을 청록과 노랑으로 새로 바꿨어요.",
+    "홈에서 건물 찍어서 찾기 버튼이 가장 크게 보여요.",
+    "건물 정보와 기록 상세에 실거래 흐름 차트가 생겼어요.",
+    "버튼이 두 번 깜빡이던 문제를 고쳤어요.",
+    "홈에서 뒤로 가면 종료할지 물어봐요."
   ],
-  "publishedAt": "2026-12-19T20:44:23+09:00"
+  "publishedAt": "2026-12-20T00:15:20+09:00"
 }
