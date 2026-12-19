@@ -1,17 +1,15 @@
 {
   "schema": 1,
   "packageName": "kr.itube.imjangkok",
-  "versionCode": 23,
+  "versionCode": 24,
   "versionName": "0.1.0",
-  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/imjangkok-23/imjangkok-23.apk",
-  "sizeBytes": 87889833,
-  "sha256": "2a2a2dfd9a02d383ebbd236d86896edbb557f8fc38548d91a4e44ee0fcdf6e45",
+  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/imjangkok-24/imjangkok-24.apk",
+  "sizeBytes": 87893853,
+  "sha256": "46f2ba55fdf6edd4dafdea80f164f733b6687d879cb0718fb472b628f5d23970",
   "notes": [
-    "홈에서 아파트 · 상가 · 토지 시세를 탭으로 골라 보고, 마지막에 본 탭을 기억해요.",
-    "건물과 땅 화면에도 종류에 맞는 상가 · 토지 실거래 시세가 나와요.",
-    "네이버 부동산에서 보기를 누르면 그 건물 주변 지도가 열려요.",
-    "지도를 끌 때 글자가 따로 움직이던 문제를 고쳤어요.",
-    "개인정보 처리방침이 바뀌어 앱에서 한 번 다시 동의가 필요해요."
+    "약관이 바뀌었을 때 나오는 동의 화면을 알아보기 쉽게 바꿨어요.",
+    "바뀐 내용을 한 줄씩 나눠 보여 드려요.",
+    "로그아웃 · 회원 탈퇴는 '동의하지 않을래요'를 누르면 나와요."
   ],
-  "publishedAt": "2026-12-19T18:56:32+09:00"
+  "publishedAt": "2026-12-19T19:45:58+09:00"
 }
