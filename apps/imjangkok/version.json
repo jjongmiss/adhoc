@@ -1,15 +1,16 @@
 {
   "schema": 1,
   "packageName": "kr.itube.imjangkok",
-  "versionCode": 21,
+  "versionCode": 22,
   "versionName": "0.1.0",
-  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/imjangkok-21/imjangkok-21.apk",
-  "sizeBytes": 87749941,
-  "sha256": "bc81fd0f02737e5c0ae2d8a4449ef6a29d5ce276d712a63485c23603fad932af",
+  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/imjangkok-22/imjangkok-22.apk",
+  "sizeBytes": 87749933,
+  "sha256": "60b9e346248e92aff88f682ace1e066a2696ed6efa4d97af1081ee19251fbf3d",
   "notes": [
-    "땅을 누르면 같은 동네의 최근 토지 거래와 ㎡당 가격을 보여 줘요.",
-    "저장 버튼을 빠르게 두 번 누르면 기록이 두 개 생기던 문제를 고쳤어요.",
-    "주변 땅의 모양과 지번 표시는 12월 26일부터 보여요."
+    "지도에서 누른 땅도 임장 기록으로 남길 수 있어요(지금은 강원도).",
+    "누르지 않아도 주변 땅의 모양과 지번이 지도에 보여요(지금은 강원도).",
+    "같은 동네의 최근 토지 거래와 ㎡당 가격을 보여 줘요.",
+    "처음 켜면 바뀐 약관에 한 번 동의해 주세요."
   ],
-  "publishedAt": "2026-12-19T13:10:37+09:00"
+  "publishedAt": "2026-12-19T13:30:53+09:00"
 }
