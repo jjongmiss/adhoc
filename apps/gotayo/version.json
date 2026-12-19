@@ -1,15 +1,16 @@
 {
   "schema": 1,
   "packageName": "com.arrivaltime.greenroute",
-  "versionCode": 55,
+  "versionCode": 56,
   "versionName": "1.0.0",
-  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-55/gotayo-55.apk",
-  "sizeBytes": 84688550,
-  "sha256": "9b2c8b2fc7d4181a8cc85be33a441bf505c623516e5915bf05c39aedb7795c6a",
+  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-56/gotayo-56.apk",
+  "sizeBytes": 84717214,
+  "sha256": "3919824e673d56eb9d6c18b167f8010641a1608de80fe9409c0bfcd1291787e3",
   "notes": [
-    "즐겨찾기에서 정류장·역·노선을 검색해 추가할 수 있어요.",
-    "위쪽 돋보기나 목록 맨 아래 버튼을 누르면 돼요.",
-    "이름 검색은 서울·강원 일부 정류장과 부산 등 지방 도시철도부터 돼요."
+    "즐겨찾기 검색이 전국 138개 시·군 정류장과 버스 노선으로 넓어졌어요.",
+    "강릉 등 강원 노선 번호와 수도권 지하철 노선으로도 찾을 수 있어요.",
+    "검색을 열면 키보드가 바로 올라오고, 가까운 곳과 노선이 먼저 나와요.",
+    "서버가 전국 목록을 받는 중이라 오늘 오후까지 일부 지역은 안 나올 수 있어요."
   ],
-  "publishedAt": "2026-12-19T11:02:21+09:00"
+  "publishedAt": "2026-12-19T12:22:19+09:00"
 }
