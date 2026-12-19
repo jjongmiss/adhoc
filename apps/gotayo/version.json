@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "packageName": "com.arrivaltime.greenroute",
-  "versionCode": 51,
+  "versionCode": 53,
   "versionName": "1.0.0",
-  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-51/gotayo-51.apk",
-  "sizeBytes": 84606082,
-  "sha256": "3054892f08f1084387398d64910d66ad656c9a97274ed8745525bb51aaa2ae96",
+  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-53/gotayo-53.apk",
+  "sizeBytes": 84638330,
+  "sha256": "2af392d66151d7da7aeea91c6b40ca3965b56610e556da551c595db7d32daf9c",
   "notes": [
-    "지하철 즐겨찾기를 상행·하행 따로 저장할 수 있어요.",
-    "저장하면 알림이 오는 요일과 시간을 알려 주고 바로 바꿀 수 있어요.",
-    "지하철 전역 도착을 지금 도착으로 알리던 문제를 고쳤어요.",
-    "지하철 거리 조건 기본값을 300m로 넓혔어요."
+    "즐겨찾기를 정류장마다 한 줄로 간소하게 바꿨어요.",
+    "정류장 알림·일괄 설정·삭제는 정류장 관리로 모았어요.",
+    "정류장에 도착했는데 곧 올 차가 없으면 한 번 알려 드려요.",
+    "알림 거리는 100m부터 고를 수 있고 30m 설정은 100m로 바뀌어요."
   ],
-  "publishedAt": "2026-12-18T16:41:28+09:00"
+  "publishedAt": "2026-12-19T10:21:17+09:00"
 }
