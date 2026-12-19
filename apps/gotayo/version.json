@@ -1,14 +1,17 @@
 {
   "schema": 1,
   "packageName": "com.arrivaltime.greenroute",
-  "versionCode": 57,
+  "versionCode": 58,
   "versionName": "1.0.0",
-  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-57/gotayo-57.apk",
-  "sizeBytes": 84717362,
-  "sha256": "6916a15ea16690b14bd152f2132811e97244ff1b7692b5dd1068ab90a967971d",
+  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-58/gotayo-58.apk",
+  "sizeBytes": 84735382,
+  "sha256": "2a02bf8cb507b4178199bced148142e9f2a8791d8a8706367b88965289ab9194",
   "notes": [
-    "즐겨찾기에서 정류장 이름 바로 뒤에 정류장 번호를 보여 줍니다.",
-    "정류장 관리 창에도 정류장 번호가 항상 나옵니다."
+    "처음 쓰는 분을 위해 지도에 첫 안내 카드를 넣었습니다.",
+    "알림 설정에서 언제 · 어디서 알리는지 그림과 문장으로 보여 줍니다.",
+    "위치와 상관없이 받는 '어디서나'를 고를 수 있습니다.",
+    "새로 저장하면 지금 시각부터 30분으로 알림 시간이 잡힙니다.",
+    "정류장 알림 설정 아이콘을 바꾸고 즐겨찾기 개수 표시를 뺐습니다."
   ],
-  "publishedAt": "2026-12-19T18:46:42+09:00"
+  "publishedAt": "2026-12-19T22:38:18+09:00"
 }
