@@ -1,15 +1,16 @@
 {
   "schema": 1,
   "packageName": "kr.itube.imjangkok",
-  "versionCode": 24,
+  "versionCode": 25,
   "versionName": "0.1.0",
-  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/imjangkok-24/imjangkok-24.apk",
-  "sizeBytes": 87893853,
-  "sha256": "46f2ba55fdf6edd4dafdea80f164f733b6687d879cb0718fb472b628f5d23970",
+  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/imjangkok-25/imjangkok-25.apk",
+  "sizeBytes": 87906257,
+  "sha256": "5123bd86b19c2b34221310a4369b92fd3568d89021a7704506da5b692ffa31b0",
   "notes": [
-    "약관이 바뀌었을 때 나오는 동의 화면을 알아보기 쉽게 바꿨어요.",
-    "바뀐 내용을 한 줄씩 나눠 보여 드려요.",
-    "로그아웃 · 회원 탈퇴는 '동의하지 않을래요'를 누르면 나와요."
+    "지역 바꾸기 화면을 새로 꾸몄어요.",
+    "시군구마다 시세와 변화율을 함께 보여줘요.",
+    "오름은 빨강, 내림은 파랑으로 보여줘요.",
+    "지금 보는 지역이 바로 보이게 목록을 열어요."
   ],
-  "publishedAt": "2026-12-19T19:45:58+09:00"
+  "publishedAt": "2026-12-19T20:44:23+09:00"
 }
