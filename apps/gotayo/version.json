@@ -1,14 +1,15 @@
 {
   "schema": 1,
   "packageName": "com.arrivaltime.greenroute",
-  "versionCode": 54,
+  "versionCode": 55,
   "versionName": "1.0.0",
-  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-54/gotayo-54.apk",
-  "sizeBytes": 84640006,
-  "sha256": "4ea933e85c9065a7601ca5f634dea7551d9a7995d99f27f79173de042f20f6f4",
+  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-55/gotayo-55.apk",
+  "sizeBytes": 84688550,
+  "sha256": "9b2c8b2fc7d4181a8cc85be33a441bf505c623516e5915bf05c39aedb7795c6a",
   "notes": [
-    "정류장·역 관리 버튼을 이름 줄의 톱니 아이콘으로 옮겼어요.",
-    "지도에서 저장한 노선을 해제할 때 삭제할지 먼저 물어봐요."
+    "즐겨찾기에서 정류장·역·노선을 검색해 추가할 수 있어요.",
+    "위쪽 돋보기나 목록 맨 아래 버튼을 누르면 돼요.",
+    "이름 검색은 서울·강원 일부 정류장과 부산 등 지방 도시철도부터 돼요."
   ],
-  "publishedAt": "2026-12-19T10:41:05+09:00"
+  "publishedAt": "2026-12-19T11:02:21+09:00"
 }
