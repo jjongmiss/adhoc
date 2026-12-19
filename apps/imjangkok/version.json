@@ -1,17 +1,16 @@
 {
   "schema": 1,
   "packageName": "kr.itube.imjangkok",
-  "versionCode": 26,
+  "versionCode": 27,
   "versionName": "0.1.0",
-  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/imjangkok-26/imjangkok-26.apk",
-  "sizeBytes": 88002233,
-  "sha256": "97cc878affdd18ad5d2114c227b1d9c4dd9e13cb31c5a0c0d90d29f0fec010f4",
+  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/imjangkok-27/imjangkok-27.apk",
+  "sizeBytes": 88021205,
+  "sha256": "87310b6c468c7fa9303b351b3bf49e1f5a8ee0fc8c327addf86f4cf76e046b1b",
   "notes": [
-    "앱 색을 청록과 노랑으로 새로 바꿨어요.",
-    "홈에서 건물 찍어서 찾기 버튼이 가장 크게 보여요.",
-    "건물 정보와 기록 상세에 실거래 흐름 차트가 생겼어요.",
-    "버튼이 두 번 깜빡이던 문제를 고쳤어요.",
-    "홈에서 뒤로 가면 종료할지 물어봐요."
+    "실거래 차트에 5년 보기를 넣었어요.",
+    "자료가 다 모인 지역부터 보여요.",
+    "좁은 화면에서 홈 버튼 글자가 끊기지 않아요.",
+    "차트 점과 남은 거래 안내를 알기 쉽게 고쳤어요."
   ],
-  "publishedAt": "2026-12-20T00:15:20+09:00"
+  "publishedAt": "2026-12-20T01:00:32+09:00"
 }
