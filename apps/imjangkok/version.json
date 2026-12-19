@@ -1,17 +1,15 @@
 {
   "schema": 1,
   "packageName": "kr.itube.imjangkok",
-  "versionCode": 20,
+  "versionCode": 21,
   "versionName": "0.1.0",
-  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/imjangkok-20/imjangkok-20.apk",
-  "sizeBytes": 87692037,
-  "sha256": "2555653f8657177cbf639b3bc41f46e6d550eb8f018751ef3da2bc9b252c7feb",
+  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/imjangkok-21/imjangkok-21.apk",
+  "sizeBytes": 87749941,
+  "sha256": "bc81fd0f02737e5c0ae2d8a4449ef6a29d5ce276d712a63485c23603fad932af",
   "notes": [
-    "땅을 누르면 건물 선택이 풀리고, 누른 땅이 색과 지번으로 보여요.",
-    "도로명판 번호로 건물을 확인하고, 간판 이름으로 찾은 건물을 후보에 보여 줘요.",
-    "찾은 거리와 건물별 거리를 보여 줘요.",
-    "올리지 못한 기록과 이유를 볼 수 있어요.",
-    "촬영·인식·저장 결과를 휴대폰 진단 기록에 자세히 남겨요."
+    "땅을 누르면 같은 동네의 최근 토지 거래와 ㎡당 가격을 보여 줘요.",
+    "저장 버튼을 빠르게 두 번 누르면 기록이 두 개 생기던 문제를 고쳤어요.",
+    "주변 땅의 모양과 지번 표시는 12월 26일부터 보여요."
   ],
-  "publishedAt": "2026-12-19T10:59:16+09:00"
+  "publishedAt": "2026-12-19T13:10:37+09:00"
 }
