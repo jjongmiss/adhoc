@@ -1,15 +1,14 @@
 {
   "schema": 1,
   "packageName": "com.arrivaltime.greenroute",
-  "versionCode": 60,
+  "versionCode": 61,
   "versionName": "1.0.0",
-  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-60/gotayo-60.apk",
-  "sizeBytes": 84868206,
-  "sha256": "22ae753a8963e5d66a1b3688a59a3bd6fa22dd202e93fb930c7fe2c03b866d94",
+  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-61/gotayo-61.apk",
+  "sizeBytes": 84868850,
+  "sha256": "ad760716ba7d9cf633b40cfa95471b3bbe65e962e60262662dbdad1bc5a007eb",
   "notes": [
-    "대구 2호선 주말 시간표에서 실제로 없는 영남대 23:31 · 23:53 사월행을 뺐어요.",
-    "주말 영남대역 막차는 23:18 이곡행으로 나와요.",
-    "부산 1~4호선과 대구 1~3호선 시간표를 공식 시각표와 모두 맞춰 봤어요."
+    "정류장에서 노선을 저장하는 버튼을 즐겨찾기 별 아이콘으로 바꿨어요.",
+    "빈 별을 누르면 저장, 채워진 별을 누르면 해제예요."
   ],
-  "publishedAt": "2026-12-20T14:59:34+09:00"
+  "publishedAt": "2026-12-20T15:37:47+09:00"
 }
