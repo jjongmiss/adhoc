@@ -1,17 +1,16 @@
 {
   "schema": 1,
   "packageName": "com.arrivaltime.greenroute",
-  "versionCode": 62,
+  "versionCode": 63,
   "versionName": "1.0.0",
-  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-62/gotayo-62.apk",
-  "sizeBytes": 85108578,
-  "sha256": "5776d42e687d5077490052a0e4747564d592efda6a52960c7a88b41c44b5d65c",
+  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-63/gotayo-63.apk",
+  "sizeBytes": 85110582,
+  "sha256": "af147184508b18422f0edb92da859751f1976a08e6a3b7f12feeef27940f7b8b",
   "notes": [
-    "설정 화면을 카드 묶음으로 새로 정리했어요.",
-    "이용 약관 및 정책 화면이 생겼고, 약관을 앱 안에서 바로 볼 수 있어요.",
-    "거리 조건 알림을 켤 때 위치 '항상 허용'을 꼭 확인해요.",
-    "즐겨찾기한 정류장은 지도에서 별 아이콘으로 보여요.",
-    "로그인이 만료되면 어느 화면에서든 로그인 화면으로 이동해요."
+    "앱 잠금을 켜 두면 생체·패턴 확인만으로 로그인이 30일 동안 이어져요.",
+    "앱을 60분 넘게 쓰지 않다가 돌아오면 생체·패턴을 다시 확인해요.",
+    "앱 잠금을 끄면 60분 넘게 쓰지 않았을 때 다시 로그인해야 해요.",
+    "알림 스위치를 켰는데 설정 실패 안내가 뜨던 문제를 고쳤어요."
   ],
-  "publishedAt": "2026-12-20T16:15:56+09:00"
+  "publishedAt": "2026-12-20T18:10:08+09:00"
 }
