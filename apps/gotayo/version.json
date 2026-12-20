@@ -1,14 +1,17 @@
 {
   "schema": 1,
   "packageName": "com.arrivaltime.greenroute",
-  "versionCode": 61,
+  "versionCode": 62,
   "versionName": "1.0.0",
-  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-61/gotayo-61.apk",
-  "sizeBytes": 84868850,
-  "sha256": "ad760716ba7d9cf633b40cfa95471b3bbe65e962e60262662dbdad1bc5a007eb",
+  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-62/gotayo-62.apk",
+  "sizeBytes": 85108578,
+  "sha256": "5776d42e687d5077490052a0e4747564d592efda6a52960c7a88b41c44b5d65c",
   "notes": [
-    "정류장에서 노선을 저장하는 버튼을 즐겨찾기 별 아이콘으로 바꿨어요.",
-    "빈 별을 누르면 저장, 채워진 별을 누르면 해제예요."
+    "설정 화면을 카드 묶음으로 새로 정리했어요.",
+    "이용 약관 및 정책 화면이 생겼고, 약관을 앱 안에서 바로 볼 수 있어요.",
+    "거리 조건 알림을 켤 때 위치 '항상 허용'을 꼭 확인해요.",
+    "즐겨찾기한 정류장은 지도에서 별 아이콘으로 보여요.",
+    "로그인이 만료되면 어느 화면에서든 로그인 화면으로 이동해요."
   ],
-  "publishedAt": "2026-12-20T15:37:47+09:00"
+  "publishedAt": "2026-12-20T16:15:56+09:00"
 }
