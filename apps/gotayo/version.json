@@ -1,17 +1,15 @@
 {
   "schema": 1,
   "packageName": "com.arrivaltime.greenroute",
-  "versionCode": 59,
+  "versionCode": 60,
   "versionName": "1.0.0",
-  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-59/gotayo-59.apk",
-  "sizeBytes": 84868502,
-  "sha256": "24eed71a893a663bdb4c7919e404d46e2d74e6093dac57ba93e32a60e2d15038",
+  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-60/gotayo-60.apk",
+  "sizeBytes": 84868206,
+  "sha256": "22ae753a8963e5d66a1b3688a59a3bd6fa22dd202e93fb930c7fe2c03b866d94",
   "notes": [
-    "즐겨찾기 알림 설정에서 첫차 · 막차 알림을 켤 수 있어요(서울 버스, 수도권 전철, 부산 · 대구 · 대전 · 광주 · 인천2호선).",
-    "지하철은 내릴 역을 고르면 그 역까지 가는 첫차 · 막차를 알려요.",
-    "서울 버스는 막차가 실제로 다가오면 몇 분 뒤 오는지 한 번 더 알려요.",
-    "대전 1호선 저녁 시각을 2026년 3월 개정에 맞추고, 빠진 막차를 넣었어요.",
-    "광주 1호선 일부 역의 토 · 휴일 · 명절 시각과 행선지를 바로잡았어요."
+    "대구 2호선 주말 시간표에서 실제로 없는 영남대 23:31 · 23:53 사월행을 뺐어요.",
+    "주말 영남대역 막차는 23:18 이곡행으로 나와요.",
+    "부산 1~4호선과 대구 1~3호선 시간표를 공식 시각표와 모두 맞춰 봤어요."
   ],
-  "publishedAt": "2026-12-20T00:24:03+09:00"
+  "publishedAt": "2026-12-20T14:59:34+09:00"
 }
