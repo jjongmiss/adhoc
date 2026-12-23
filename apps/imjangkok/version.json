@@ -1,16 +1,17 @@
 {
   "schema": 1,
   "packageName": "kr.itube.imjangkok",
-  "versionCode": 27,
+  "versionCode": 29,
   "versionName": "0.1.0",
-  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/imjangkok-27/imjangkok-27.apk",
-  "sizeBytes": 88021205,
-  "sha256": "87310b6c468c7fa9303b351b3bf49e1f5a8ee0fc8c327addf86f4cf76e046b1b",
+  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/imjangkok-29/imjangkok-29.apk",
+  "sizeBytes": 87996109,
+  "sha256": "c238f80e7a218a3568feb3ff162b7da0df9f7dffcc647fa193c2d97d6b0c5856",
   "notes": [
-    "실거래 차트에 5년 보기를 넣었어요.",
-    "자료가 다 모인 지역부터 보여요.",
-    "좁은 화면에서 홈 버튼 글자가 끊기지 않아요.",
-    "차트 점과 남은 거래 안내를 알기 쉽게 고쳤어요."
+    "설정 화면을 카드 묶음으로 바꿨어요.",
+    "이용약관 화면을 새 모양으로 바꿨어요.",
+    "땅 주소(예: 소유리 129-1)로도 찾을 수 있어요.",
+    "건물 상세에 지도 아이콘이 생겼고 지도에서 고르기가 그 주소에서 열려요.",
+    "스플래시를 예전 임장콕 이미지로 되돌렸어요."
   ],
-  "publishedAt": "2026-12-20T01:00:32+09:00"
+  "publishedAt": "2026-12-24T07:39:44+09:00"
 }
