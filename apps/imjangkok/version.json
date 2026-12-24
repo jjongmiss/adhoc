@@ -1,17 +1,15 @@
 {
   "schema": 1,
   "packageName": "kr.itube.imjangkok",
-  "versionCode": 29,
+  "versionCode": 30,
   "versionName": "0.1.0",
-  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/imjangkok-29/imjangkok-29.apk",
-  "sizeBytes": 87996109,
-  "sha256": "c238f80e7a218a3568feb3ff162b7da0df9f7dffcc647fa193c2d97d6b0c5856",
+  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/imjangkok-30/imjangkok-30.apk",
+  "sizeBytes": 88020949,
+  "sha256": "24d448d85067aa36da3510515d5d5f49aefa76161f6255295b45db2a4c0d02be",
   "notes": [
-    "설정 화면을 카드 묶음으로 바꿨어요.",
-    "이용약관 화면을 새 모양으로 바꿨어요.",
-    "땅 주소(예: 소유리 129-1)로도 찾을 수 있어요.",
-    "건물 상세에 지도 아이콘이 생겼고 지도에서 고르기가 그 주소에서 열려요.",
-    "스플래시를 예전 임장콕 이미지로 되돌렸어요."
+    "앱 아이콘과 스플래시에 땅(필지)을 더했어요.",
+    "로그인 제목을 '건물은 찍고, 땅은 눌러서 확인'으로 바꿨어요.",
+    "홈 · 검색 안내에 땅 · 지번 찾기를 넣었어요."
   ],
-  "publishedAt": "2026-12-24T07:39:44+09:00"
+  "publishedAt": "2026-12-24T09:41:38+09:00"
 }
