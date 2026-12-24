@@ -1,15 +1,17 @@
 {
   "schema": 1,
   "packageName": "kr.itube.imjangkok",
-  "versionCode": 30,
+  "versionCode": 31,
   "versionName": "0.1.0",
-  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/imjangkok-30/imjangkok-30.apk",
-  "sizeBytes": 88020949,
-  "sha256": "24d448d85067aa36da3510515d5d5f49aefa76161f6255295b45db2a4c0d02be",
+  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/imjangkok-31/imjangkok-31.apk",
+  "sizeBytes": 88120837,
+  "sha256": "66516b55549f1b32854cf6f3adb804adca127da00885a5664e0ad7d5d9c64132",
   "notes": [
-    "앱 아이콘과 스플래시에 땅(필지)을 더했어요.",
-    "로그인 제목을 '건물은 찍고, 땅은 눌러서 확인'으로 바꿨어요.",
-    "홈 · 검색 안내에 땅 · 지번 찾기를 넣었어요."
+    "사진을 찍으면 건물과 함께 앞의 땅도 후보로 나와요.",
+    "땅을 고르면 건물처럼 땅 상세(지목·면적·공시지가·동네 거래)를 보여줘요.",
+    "주소 검색에서 땅을 누르면 바로 땅 상세로 가요.",
+    "저장 전이나 기록에서 건물 ↔ 땅을 바꿀 수 있어요.",
+    "홈을 올리면 위 찍기 영역은 고정되고 카드가 겹쳐 올라가요."
   ],
-  "publishedAt": "2026-12-24T09:41:38+09:00"
+  "publishedAt": "2026-12-24T15:00:32+09:00"
 }
