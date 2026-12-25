@@ -1,14 +1,15 @@
 {
   "schema": 1,
   "packageName": "com.arrivaltime.greenroute",
-  "versionCode": 71,
+  "versionCode": 72,
   "versionName": "1.0.0",
-  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-71/gotayo-71.apk",
-  "sizeBytes": 85334837,
-  "sha256": "2e33aaa555072673b0a754b4173fcece4147ac2e12ff23eb6eb53a6fb9ee2d80",
+  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-72/gotayo-72.apk",
+  "sizeBytes": 85335145,
+  "sha256": "2ac2a706d98597d20c871805ffb6e352adbc8ccc3d844d8eecd9f45195b324bc",
   "notes": [
-    "앱 종료 확인 창에서 광고 제거",
-    "광고 제거 화면에서 「앱을 끝낼 때 나오는 광고」 항목 삭제"
+    "앱을 나갔다 오거나 창을 닫으면 아래 배너 광고가 사라지던 문제 수정",
+    "광고가 없으면 3번 다시 시도한 뒤 「광고 준비 중」 대신 배너 자리를 숨김",
+    "테스트 빌드 70·71에서 지도가 나오지 않던 문제 수정"
   ],
-  "publishedAt": "2026-12-26T00:19:10+09:00"
+  "publishedAt": "2026-12-26T00:32:52+09:00"
 }
