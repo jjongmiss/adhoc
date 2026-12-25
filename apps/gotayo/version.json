@@ -1,15 +1,15 @@
 {
   "schema": 1,
   "packageName": "com.arrivaltime.greenroute",
-  "versionCode": 72,
+  "versionCode": 75,
   "versionName": "1.0.0",
-  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-72/gotayo-72.apk",
-  "sizeBytes": 85335145,
-  "sha256": "2ac2a706d98597d20c871805ffb6e352adbc8ccc3d844d8eecd9f45195b324bc",
+  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-75/gotayo-75.apk",
+  "sizeBytes": 85351885,
+  "sha256": "5c761062b58ecf8242a0ce96452c509478d804597adb1dc08f4d7d618eab2dad",
   "notes": [
-    "앱을 나갔다 오거나 창을 닫으면 아래 배너 광고가 사라지던 문제 수정",
-    "광고가 없으면 3번 다시 시도한 뒤 「광고 준비 중」 대신 배너 자리를 숨김",
-    "테스트 빌드 70·71에서 지도가 나오지 않던 문제 수정"
+    "인터넷이 끊긴 채 앱을 켜면 안내 창이 뜨고 다시 시도하거나 종료할 수 있어요",
+    "정류장 조회 · 검색 · 약관 등을 쓰다 인터넷이 끊기면 다시 시도 · 취소 창이 떠요",
+    "검색 실패 때 영어 오류 대신 한국어 안내가 나와요"
   ],
-  "publishedAt": "2026-12-26T00:32:52+09:00"
+  "publishedAt": "2026-12-26T01:05:18+09:00"
 }
