@@ -1,17 +1,16 @@
 {
   "schema": 1,
   "packageName": "com.arrivaltime.greenroute",
-  "versionCode": 64,
+  "versionCode": 66,
   "versionName": "1.0.0",
-  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-64/gotayo-64.apk",
-  "sizeBytes": 85122530,
-  "sha256": "f2ac5a7d272132d4cf565a40b61b58aaaf01b1d500603942132270f6f0fcd148",
+  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-66/gotayo-66.apk",
+  "sizeBytes": 85341017,
+  "sha256": "82cf74a8244dc7436a7e31b495c0f7f9d3f3d23cdb09472d5a43c695a150d433",
   "notes": [
-    "로그인 정보(토큰 · 이름 · 이메일)를 폰에 저장하지 않아요.",
-    "앱을 종료했다 켜면 지문 · PIN 확인 뒤 새로 로그인돼요(간편 로그인).",
-    "간편 로그인을 끄면 앱을 종료할 때마다 다시 로그인해요.",
-    "30일 넘게 쓰지 않으면 다시 로그인해요.",
-    "마지막으로 본 지도 위치도 더는 저장하지 않아요."
+    "설정에서 닉네임과 프로필 사진을 정할 수 있어요.",
+    "같은 정류장 · 같은 버스의 도착 알림은 최신 알림 하나만 남아요.",
+    "전면 광고는 정류장 상세나 즐겨찾기를 닫을 때 나와요(테스트 광고).",
+    "멤버십 이름을 「광고 제거」로 바꿨어요(이 테스트 앱에는 안 보여요)."
   ],
-  "publishedAt": "2026-12-20T19:10:33+09:00"
+  "publishedAt": "2026-12-25T19:10:13+09:00"
 }
