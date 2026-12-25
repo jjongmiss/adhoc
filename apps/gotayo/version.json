@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "packageName": "com.arrivaltime.greenroute",
-  "versionCode": 68,
+  "versionCode": 70,
   "versionName": "1.0.0",
-  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-68/gotayo-68.apk",
-  "sizeBytes": 85343813,
-  "sha256": "adba345dd93f046655af34bec529e9537f5a071f5b4649958fd7876848dfe8ba",
+  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-70/gotayo-70.apk",
+  "sizeBytes": 85343437,
+  "sha256": "df6ca1be2e5a29c4e40d408fcc383d1fa4e22ff9c97f924720e7378b5ffcd2dc",
   "notes": [
-    "가입할 때 만 14세 이상인지 확인해요.",
-    "「앱 품질 개선」을 설정 첫 화면에서 「앱 정보」 안으로 옮겼어요."
+    "환불되면 광고 제거 화면의 「복원했어요」 안내가 사라지게 수정",
+    "광고 제거 화면의 전체 화면 광고 설명을 실제 나오는 때에 맞게 수정"
   ],
-  "publishedAt": "2026-12-25T19:58:04+09:00"
+  "publishedAt": "2026-12-26T00:11:21+09:00"
 }
