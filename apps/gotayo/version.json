@@ -1,15 +1,14 @@
 {
   "schema": 1,
   "packageName": "com.arrivaltime.greenroute",
-  "versionCode": 67,
+  "versionCode": 68,
   "versionName": "1.0.0",
-  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-67/gotayo-67.apk",
-  "sizeBytes": 85343085,
-  "sha256": "395c2d774f76239cefaad0a5768f985473f2e0ee7655af0ce6d1bd39fc61e7fa",
+  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-68/gotayo-68.apk",
+  "sizeBytes": 85343813,
+  "sha256": "adba345dd93f046655af34bec529e9537f5a071f5b4649958fd7876848dfe8ba",
   "notes": [
-    "프로필에 로그인한 계정을 글자 대신 아이콘으로 보여 줘요.",
-    "설정에서 닉네임과 프로필 사진을 정할 수 있어요.",
-    "같은 정류장 · 같은 버스의 도착 알림은 최신 알림 하나만 남아요."
+    "가입할 때 만 14세 이상인지 확인해요.",
+    "「앱 품질 개선」을 설정 첫 화면에서 「앱 정보」 안으로 옮겼어요."
   ],
-  "publishedAt": "2026-12-25T19:33:30+09:00"
+  "publishedAt": "2026-12-25T19:58:04+09:00"
 }
