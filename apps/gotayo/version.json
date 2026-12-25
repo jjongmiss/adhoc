@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "packageName": "com.arrivaltime.greenroute",
-  "versionCode": 70,
+  "versionCode": 71,
   "versionName": "1.0.0",
-  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-70/gotayo-70.apk",
-  "sizeBytes": 85343437,
-  "sha256": "df6ca1be2e5a29c4e40d408fcc383d1fa4e22ff9c97f924720e7378b5ffcd2dc",
+  "apkUrl": "https://github.com/jjongmiss/adhoc/releases/download/gotayo-71/gotayo-71.apk",
+  "sizeBytes": 85334837,
+  "sha256": "2e33aaa555072673b0a754b4173fcece4147ac2e12ff23eb6eb53a6fb9ee2d80",
   "notes": [
-    "환불되면 광고 제거 화면의 「복원했어요」 안내가 사라지게 수정",
-    "광고 제거 화면의 전체 화면 광고 설명을 실제 나오는 때에 맞게 수정"
+    "앱 종료 확인 창에서 광고 제거",
+    "광고 제거 화면에서 「앱을 끝낼 때 나오는 광고」 항목 삭제"
   ],
-  "publishedAt": "2026-12-26T00:11:21+09:00"
+  "publishedAt": "2026-12-26T00:19:10+09:00"
 }
